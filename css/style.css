@@ -592,7 +592,7 @@ h2 em {
 }
 
 .food-band-image {
-  background: url("/assets/images/home-world-dishes.jpg") center 55% / cover;
+  background: url("../assets/images/home-world-dishes.jpg") center 55% / cover;
 }
 
 .food-band-overlay {
