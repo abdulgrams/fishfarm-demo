@@ -212,23 +212,24 @@ button {
   will-change: opacity, transform;
 }
 
+
 .hero-slide.slide-1 {
-  background-image: url("/assets/images/slider-rooftop-wide.jpg");
+  background-image: url("../assets/images/slider-rooftop-wide.jpg");
   animation-delay: 0s;
 }
 
 .hero-slide.slide-2 {
-  background-image: url("/assets/images/poise-bar.png");
+  background-image: url("../assets/images/poise-bar.png");
   animation-delay: -18s;
 }
 
 .hero-slide.slide-3 {
-  background-image: url("/assets/images/kartel-lounge.png");
+  background-image: url("../assets/images/kartel-lounge.png");
   animation-delay: -12s;
 }
 
 .hero-slide.slide-4 {
-  background-image: url("/assets/images/Farmer’s.png");
+  background-image: url("../assets/images/Farmer’s.png");
   animation-delay: -6s;
 }
 
