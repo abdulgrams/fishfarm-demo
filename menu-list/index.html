@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore the menus at Fish Farm Lagos — Farmer's Restaurant, The Poise Bar and De Kartel."
+    />
+    <title>Our Menus — Fish Farm Lagos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/menu-list.css" />
+
+    <script src="js/menu-list.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>Good food. Great company. Your kind of moment.</span>
+      <a href="tel:+2347089140339">+234 708 914 0339</a>
+    </div>
+
+    <header class="site-header">
+      <a
+        class="brand"
+        href="../index.html"
+        aria-label="Fish Farm Lagos homepage"
+      >
+        <span class="brand-mark" aria-hidden="true"
+          ><img src="/assets/images/logo.png" alt=""
+        /></span>
+        <span class="brand-copy"
+          ><strong>FISH FARM</strong
+          ><small>LAGOS · DINE · UNWIND · CELEBRATE</small></span
+        >
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav
+        class="nav primary-nav"
+        id="main-navigation"
+        aria-label="Main navigation"
+      >
+        <a href="../index.html">Home</a>
+        <a href="../index.html#story">About</a>
+        <a href="../index.html#experiences">Experiences</a>
+        <a class="active" href="index.html">Our Menus</a>
+        <a class="nav-cta" href="../index.html#reservation"
+          >Plan a Visit <span aria-hidden="true">↗</span></a
+        >
+      </nav>
+    </header>
+
+    <main>
+      <section class="menu-hero" id="menuHero">
+        <!-- Background slides -->
+        <div class="menu-hero-slides" aria-hidden="true">
+          <div class="menu-hero-slide active">
+            <img src="../assets/images/cocktails.jpg" alt="" />
+          </div>
+
+          <div class="menu-hero-slide">
+            <img src="../assets/images/s-m.jpg" alt="" />
+          </div>
+
+          <div class="menu-hero-slide">
+            <img src="../assets/images/meal-1.png" alt="" />
+          </div>
+
+          <div class="menu-hero-slide">
+            <img src="../assets/images/bg-mael.jpg" alt="" />
+          </div>
+        </div>
+
+        <!-- Dark overlay -->
+        <div class="menu-hero-shade"></div>
+
+        <!-- Main hero content -->
+        <div class="wrap menu-hero-content">
+          <a class="back-link" href="../index.html">
+            <span aria-hidden="true">←</span> Back to homepage
+          </a>
+
+          <p class="eyebrow light"><span></span> A TASTE OF FISH FARM LAGOS</p>
+
+          <h1>
+            Good things<br />
+            are on the <em>menu.</em>
+          </h1>
+
+          <p class="hero-description">
+            Every space has its own flavour. Explore all five outlet menus and
+            find something for your next visit.
+          </p>
+
+          <a class="hero-scroll" href="#outlets">
+            Explore the outlets <span>↓</span>
+          </a>
+        </div>
+
+        <!-- Image preview cards -->
+        <div class="hero-preview-cards" aria-label="Choose a hero image">
+          <button
+            class="hero-preview active"
+            type="button"
+            data-slide="0"
+            aria-label="Show rooftop dining image"
+            aria-pressed="true"
+          >
+            <img src="../assets/images/cocktails.jpg" alt="" />
+            <span class="preview-caption">cocktails</span>
+          </button>
+
+          <button
+            class="hero-preview"
+            type="button"
+            data-slide="1"
+            aria-label="Show restaurant food image"
+            aria-pressed="false"
+          >
+            <img src="../assets/images/s-m.jpg" alt="" />
+            <span class="preview-caption">Smoothies & Milkshakes </span>
+          </button>
+
+          <button
+            class="hero-preview"
+            type="button"
+            data-slide="2"
+            aria-label="Show dining setting image"
+            aria-pressed="false"
+          >
+            <img src="../assets/images/meal-1.png" alt="" />
+            <span class="preview-caption">Grilled Catfish</span>
+          </button>
+        </div>
+
+        <!-- Slider controls -->
+        <div class="hero-slider-controls">
+          <div class="hero-arrows">
+            <button
+              class="hero-arrow"
+              id="heroPrev"
+              type="button"
+              aria-label="Previous image"
+            >
+              ←
+            </button>
+
+            <button
+              class="hero-arrow"
+              id="heroNext"
+              type="button"
+              aria-label="Next image"
+            >
+              →
+            </button>
+          </div>
+
+          <div class="hero-dots" aria-label="Choose slide">
+            <button
+              class="hero-dot active"
+              type="button"
+              data-slide="0"
+              aria-label="Go to slide 1"
+              aria-current="true"
+            ></button>
+
+            <button
+              class="hero-dot"
+              type="button"
+              data-slide="1"
+              aria-label="Go to slide 2"
+            ></button>
+
+            <button
+              class="hero-dot"
+              type="button"
+              data-slide="2"
+              aria-label="Go to slide 3"
+            ></button>
+
+            <button
+              class="hero-dot"
+              type="button"
+              data-slide="3"
+              aria-label="Go to slide 4"
+            ></button>
+          </div>
+        </div>
+
+        <div class="hero-index">
+          MENUS <span>—</span> <span id="heroSlideNumber">01</span> / 04
+        </div>
+      </section>
+
+      <section class="outlets section-pad" id="outlets">
+        <div class="wrap">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> PICK YOUR EXPERIENCE</p>
+              <h2>Explore our <em>outlets.</em></h2>
+            </div>
+            <p>
+              From restaurant favourites to rooftop dining, choose one of our
+              five menus below.
+            </p>
+          </div>
+
+          <div class="outlet-grid">
+            <article class="outlet-card">
+              <a
+                class="outlet-image"
+                href="../menus/farmersmenu.html"
+                aria-label="View Farmer's Restaurant menu"
+              >
+                <img
+                  src="../assets/images/Farmer’s.png"
+                  alt="Warm and inviting restaurant interior"
+                  loading="lazy"
+                />
+                <span class="outlet-number">01</span>
+                <span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="outlet-details">
+                <p class="outlet-type">RESTAURANT · DINING</p>
+                <h3>Farmer's Restaurant</h3>
+                <p>
+                  Comforting favourites, hearty meals and flavours to share with
+                  family and friends.
+                </p>
+                <a class="outlet-link" href="../menus/farmersmenu.html"
+                  >Explore Farmer's menu <span>↗</span></a
+                >
+              </div>
+            </article>
+
+            <article class="outlet-card">
+              <a
+                class="outlet-image"
+                href="../menus/poisemenu.html"
+                aria-label="View The Poise Bar menu"
+              >
+                <img
+                  src="../assets/images/poise-bar.png"
+                  alt="Lounge bar with ambient lighting"
+                  loading="lazy"
+                />
+                <span class="outlet-number">02</span>
+                <span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="outlet-details">
+                <p class="outlet-type">BAR · UNWIND</p>
+                <h3>The Poise Bar</h3>
+                <p>
+                  A relaxed bar experience for catching up, unwinding and
+                  enjoying your favourite drinks.
+                </p>
+                <a class="outlet-link" href="../menus/poisemenu.html"
+                  >Explore Poise menu <span>↗</span></a
+                >
+              </div>
+            </article>
+
+            <article class="outlet-card">
+              <a
+                class="outlet-image"
+                href="../menus/dekartelmenu.html"
+                aria-label="View De Kartel menu"
+              >
+                <img
+                  src="../assets/images/kartel-lounge.png"
+                  alt="Drinks prepared for an evening out"
+                  loading="lazy"
+                />
+                <span class="outlet-number">03</span>
+                <span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="outlet-details">
+                <p class="outlet-type">LOUNGE · NIGHTLIFE</p>
+                <h3>De Kartel</h3>
+                <p>
+                  Explore the menu, gather your people and set the tone for a
+                  memorable night.
+                </p>
+                <a class="outlet-link" href="../menus/dekartelmenu.html"
+                  >Explore De Kartel menu <span>↗</span></a
+                >
+              </div>
+            </article>
+
+            <article class="outlet-card">
+              <a
+                class="outlet-image"
+                href="../menus/pool-side-menu.html"
+                aria-label="View Roof Top menu"
+              >
+                <img
+                  src="../assets/images/pool-side.png"
+                  alt="Beautifully presented meal on a table"
+                  loading="lazy"
+                />
+                <span class="outlet-number">04</span
+                ><span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="outlet-details">
+                <p class="outlet-type">POOL SIDE · DINING</p>
+                <h3>Pool Side</h3>
+                <p>
+                  Explore pool-side favourites, grilled dishes, platters and
+                  refreshing cocktails & mocktails options.
+                </p>
+                <a class="outlet-link" href="../menus/rooftop-menu.html"
+                  >Explore pool side menu <span>↗</span></a
+                >
+              </div>
+            </article>
+
+            <article class="outlet-card">
+              <a
+                class="outlet-image"
+                href="../menus/rooftop-menu.html"
+                aria-label="View Roof Top menu"
+              >
+                <img
+                  src="../assets/images/rooftop.png"
+                  alt="Beautifully presented meal on a table"
+                  loading="lazy"
+                />
+                <span class="outlet-number">05</span
+                ><span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="outlet-details">
+                <p class="outlet-type">ROOFTOP · DINING</p>
+                <h3>Roof Top</h3>
+                <p>
+                  Explore rooftop favourites, grilled dishes, platters and
+                  refreshing cocktails & mocktails options.
+                </p>
+                <a class="outlet-link" href="../menus/rooftop-menu.html"
+                  >Explore Roof Top menu <span>↗</span></a
+                >
+              </div>
+            </article>
+          </div>
+          <p class="menu-note">
+            <span aria-hidden="true">✳</span> Menu items and prices may change.
+            Please contact the team to confirm current availability.
+          </p>
+        </div>
+      </section>
+
+      <section class="menu-cta">
+        <div
+          class="menu-cta-image"
+          role="img"
+          aria-label="Dining table prepared for a meal"
+          style="background-image: url(../assets/images/img1.jpg)"
+        ></div>
+        <div class="menu-cta-shade"></div>
+        <div class="wrap menu-cta-content">
+          <p class="eyebrow light"><span></span> READY WHEN YOU ARE</p>
+          <h2>Found your <em>favourite?</em></h2>
+          <p>
+            Make a plan, bring your people and enjoy your next Fish Farm Lagos
+            experience.
+          </p>
+          <div class="cta-actions">
+            <a class="button button-gold" href="../index.html#reservation"
+              >Plan your visit <span>↗</span></a
+            >
+            <a class="button button-outline" href="tel:+2347089140339"
+              >Call us</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="../index.html"
+            ><span class="brand-mark"
+              ><img src="/assets/images/logo.png" alt="" /></span
+            ><span class="brand-copy"
+              ><strong>FISH FARM</strong
+              ><small>LAGOS · DINE · UNWIND · CELEBRATE</small></span
+            ></a
+          >
+          <p>
+            A destination for good food, good company and memorable moments in
+            Lagos.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h4>Explore</h4>
+          <a href="../index.html">Home</a
+          ><a href="../index.html#story">Our story</a
+          ><a href="../index.html#experiences">Experiences</a
+          ><a href="index.html">Our menus</a>
+        </div>
+        <div class="footer-column">
+          <h4>Our menus</h4>
+          <a href="../menus/farmersmenu.html">Farmer's Restaurant</a
+          ><a href="../menus/farmers-lounge-menu.html">Farmer's Lounge</a
+          ><a href="../menus/poisemenu.html">The Poise Bar</a
+          ><a href="../menus/dekartelmenu.html">De Kartel</a
+          ><a href="../menus/rooftop-menu.html">Roof Top</a>
+        </div>
+        <div class="footer-column">
+          <h4>Visit us</h4>
+          <p>1–3 Ogudu Road,<br />Ogudu, Lagos, Nigeria</p>
+          <a href="tel:+2347089140339">+234 708 914 0339</a
+          ><a
+            href="https://maps.google.com/?q=Fish+Farm+Lagos+Ogudu"
+            target="_blank"
+            rel="noreferrer"
+            >Get directions ↗</a
+          >
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span
+          >© <span id="year"></span> Fish Farm Lagos. Concept recreation for
+          learning.</span
+        ><a href="#">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

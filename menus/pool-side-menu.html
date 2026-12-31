@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore the Farmer's Lounge menu at Fish Farm Lagos."
+    />
+    <title>Farmer's Lounge Menu — Fish Farm Lagos</title>
+    <link rel="stylesheet" href="css/menu.css" />
+    <script src="js/menu.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>Good food. Great company. Your kind of moment.</span
+      ><a href="tel:+2347089140339">+234 708 914 0339</a>
+    </div>
+    <header class="site-header">
+      <a
+        class="brand"
+        href="../index.html"
+        aria-label="Fish Farm Lagos homepage"
+        ><span class="brand-mark"
+          ><img src="/assets/images/logo.png" alt="logo" /></span
+        ><span class="brand-copy"
+          ><strong>FISH FARM</strong
+          ><small>LAGOS · DINE · UNWIND · CELEBRATE</small></span
+        ></a
+      >
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../index.html">Home</a
+        ><a href="../menu-list/index.html">All menus</a
+        ><a href="../index.html#story">About</a
+        ><a class="nav-cta" href="../index.html#reservation">Plan a Visit ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="menu-hero">
+        <div
+          class="hero-image"
+          style="background-image: url(/assets/images/pool-side.png)"
+        ></div>
+        <div class="hero-shade"></div>
+        <div class="wrap hero-content">
+          <a class="back-link" href="../menu-list/index.html">← All menus</a>
+          <p class="eyebrow" style="color: #e1c58e">LOUNGE · FOOD & DINING</p>
+          <h1>Pool Side<br /><em>Menu.</em></h1>
+          <p>
+            A lounge-friendly selection of grilled plates, shareable bites and
+            refreshing drinks.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#menu">Browse the menu ↓</a
+            ><a class="button button-outline" href="tel:+2347089140339"
+              >Call to confirm</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="menu-section" id="menu">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">MADE FOR YOUR MOMENT</p>
+              <h2>Explore the <em>menu.</em></h2>
+            </div>
+            <p>
+              Browse by category. Menu selections and prices can change, so
+              contact the team to confirm availability before visiting.
+            </p>
+          </div>
+
+          <div class="menu-search">
+            <div class="search-box">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+
+              <input
+                type="search"
+                id="menuSearch"
+                placeholder="Search dishes, drinks or ingredients..."
+                autocomplete="off"
+                aria-label="Search The Poise Bar menu"
+              />
+
+              <button type="button" id="clearSearch" hidden>Clear</button>
+            </div>
+
+            <p id="searchResults" aria-live="polite"></p>
+
+            <div id="noResults" hidden>
+              <h3>No matching dishes found</h3>
+              <p>Try another dish or search term.</p>
+            </div>
+          </div>
+
+          <div class="menu-layout">
+            <nav class="category-nav" aria-label="Menu categories">
+              <a href="#category-0">Food Specials</a>
+              <a href="#category-1">Pepper Soups</a>
+              <a href="#category-2">Spicy Bites</a>
+              <a href="#category-3">Grill</a>
+              <a href="#category-4">Shawarma</a>
+              <a href="#category-5">Sides</a>
+              <a href="#category-6">Platters</a>
+              <a href="#category-7">Beer & Bitters</a>
+            </nav>
+
+            <div class="menu-groups" id="menuGroups">
+              <section class="menu-group" id="category-0">
+                <h3>Food Specials</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Kartel Pasta</span><strong>₦21,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Kartel Asun</span><strong>₦11,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Jollof / Fried Rice Fiesta</span
+                    ><strong>₦18,920</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Jollof fried rice + Proteins</span
+                    ><strong>₦18,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Tilapia Stew</span><strong>₦23,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Turkey Stew</span><strong>₦56,760</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>1 Litre of stew</span><strong>₦33,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Small Chops</span><strong>₦7,700</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-1">
+                <h3>Pepper Soups</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Chicken Peppersoup</span><strong>₦14,190</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Catfish Peppersoup</span><strong>₦25,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Croaker Peppersoup</span><strong>₦23,430</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-2">
+                <h3>Spicy Bites</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Peppered Turkey</span><strong>₦13,750</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Peppered Goatmeat</span><strong>₦15,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Peppered Snail</span><strong>₦19,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fikwobi</span><strong>₦23,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chikwobi</span><strong>₦11,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Isi Ewu</span><strong>₦19,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Nkwobi</span><strong>₦13,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span
+                      >Peppered Chicken / Goatmeat / Turkey / Spicy Chicken
+                      Wings</span
+                    ><strong>₦13,750</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Gizzard / Beef</span><strong>₦11,880</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Snail</span><strong>₦19,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Spicy Chicken Wings</span><strong>₦12,500</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-3">
+                <h3>Grill</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Grilled Catfish</span><strong>₦25,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grilled Croaker</span><strong>₦25,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grilled Half Chicken</span><strong>₦20,350</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Whole Chicken</span><strong>₦38,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grilled Jumbo Prawn</span><strong>₦37,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grilled Croaker Medium</span><strong>₦23,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>XXL Croaker</span><strong>₦33,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-4">
+                <h3>Shawarma</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Shawarma Beef</span><strong>₦7,150</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Shawarma Chicken</span><strong>₦7,150</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Kartel Shawarma</span><strong>₦6,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Kartel Mixed Shawarma</span><strong>₦13,200</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-5">
+                <h3>Sides</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Coleslaw</span><strong>₦2,750</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>French fries / Plantain / Potato / Yam</span
+                    ><strong>₦3,850</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fried rice / Jollof rice</span><strong>₦4,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Sausage</span><strong>₦1,650</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>White rice</span><strong>₦3,850</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-6">
+                <h3>Platters</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Azul Platter</span><strong>₦177,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Surf and Turf</span><strong>₦212,850</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Kartel Platter</span><strong>₦100,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Poise Jewel</span><strong>₦77,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Poise Gold</span><strong>₦100,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Odogwu Platter</span><strong>₦294,800</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-7">
+                <h3>Beer & Bitters</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Heineken</span><strong>₦3,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Budweiser</span><strong>₦3,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Origin Bitters</span><strong>₦5,000</strong>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="menu-cta">
+        <div class="wrap menu-cta-inner">
+          <div>
+            <p class="eyebrow" style="color: #e1c58e">YOUR NEXT VISIT</p>
+            <h2>Make it a <em>moment.</em></h2>
+            <p>
+              Questions about an item or its current price? Contact the Fish
+              Farm Lagos team to confirm the latest menu.
+            </p>
+          </div>
+          <a class="button button-gold" href="tel:+2347089140339"
+            >Call +234 708 914 0339 ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <span
+          >© <span data-year></span> Fish Farm Lagos · Concept recreation for
+          learning</span
+        ><span>1–3 Ogudu Road, Ogudu, Lagos</span
+        ><a href="../menu-list/index.html">Back to all menus ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

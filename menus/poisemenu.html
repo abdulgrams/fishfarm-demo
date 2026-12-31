@@ -1,0 +1,1625 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore the The Poise Bar menu at Fish Farm Lagos."
+    />
+    <title>The Poise Bar Menu — Fish Farm Lagos</title>
+    <link rel="stylesheet" href="css/menu.css" />
+
+    <style>
+      .menu-search-panel {
+        margin: 28px 0 30px;
+        padding: 20px;
+        background: #fff;
+        border: 1px solid rgba(197, 165, 107, 0.35);
+        border-radius: 16px;
+        box-shadow: 0 12px 35px rgba(23, 27, 25, 0.05);
+      }
+      .menu-search-box {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        max-width: 760px;
+        margin: auto;
+        padding: 5px 7px 5px 17px;
+        border: 1px solid #ded8cd;
+        border-radius: 999px;
+        background: #fff;
+        transition:
+          border-color 0.25s,
+          box-shadow 0.25s;
+      }
+      .menu-search-box:focus-within {
+        border-color: #c5a56b;
+        box-shadow: 0 0 0 4px rgba(197, 165, 107, 0.14);
+      }
+      .menu-search-icon {
+        font-size: 22px;
+        color: #a18451;
+        line-height: 1;
+      }
+      #menuSearch {
+        width: 100%;
+        min-width: 0;
+        padding: 12px 0;
+        border: 0;
+        outline: 0;
+        background: transparent;
+        color: #171b19;
+        font: inherit;
+        font-size: 15px;
+      }
+      #menuSearch::placeholder {
+        color: #99958c;
+      }
+      #clearMenuSearch {
+        flex: none;
+        padding: 10px 17px;
+        border: 0;
+        border-radius: 999px;
+        background: #171b19;
+        color: #fff;
+        font: inherit;
+        font-size: 13px;
+        cursor: pointer;
+        transition: background 0.2s;
+      }
+      #clearMenuSearch:hover {
+        background: #a18451;
+      }
+      #clearMenuSearch[hidden] {
+        display: none;
+      }
+      #menuSearchStatus {
+        max-width: 760px;
+        margin: 11px auto 0;
+        color: #77736b;
+        font-size: 13px;
+      }
+      #menuSearchEmpty {
+        margin: 25px 0;
+        padding: 35px 20px;
+        text-align: center;
+        border: 1px dashed #d5c8b2;
+        border-radius: 14px;
+        color: #77736b;
+      }
+      #menuSearchEmpty strong {
+        display: block;
+        margin-bottom: 6px;
+        color: #252720;
+        font-family: Georgia, serif;
+        font-size: 22px;
+      }
+      .menu-group[hidden],
+      .menu-item[hidden] {
+        display: none !important;
+      }
+      .menu-layout.is-searching {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .menu-layout.is-searching .category-nav {
+        display: none;
+      }
+      .menu-layout.is-searching .menu-groups {
+        width: 100%;
+      }
+      @media (max-width: 600px) {
+        .menu-search-panel {
+          padding: 14px;
+        }
+        .menu-search-box {
+          gap: 8px;
+          padding-left: 12px;
+        }
+        #menuSearch {
+          font-size: 14px;
+        }
+        #clearMenuSearch {
+          padding: 9px 12px;
+        }
+      }
+    </style>
+
+    <script src="js/menu.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>Good food. Great company. Your kind of moment.</span
+      ><a href="tel:+2347089140339">+234 708 914 0339</a>
+    </div>
+    <header class="site-header">
+      <a
+        class="brand"
+        href="../index.html"
+        aria-label="Fish Farm Lagos homepage"
+        ><span class="brand-mark"
+          ><img src="/assets/images/logo.png" alt="logo" /></span
+        ><span class="brand-copy"
+          ><strong>FISH FARM</strong
+          ><small>LAGOS · DINE · UNWIND · CELEBRATE</small></span
+        ></a
+      >
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../index.html">Home</a
+        ><a href="../menu-list/index.html">All menus</a
+        ><a href="../index.html#story">About</a
+        ><a class="nav-cta" href="../index.html#reservation">Plan a Visit ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="menu-hero">
+        <div
+          class="hero-image"
+          style="background-image: url(../assets/images/poise-bar.png)"
+        ></div>
+        <div class="hero-shade"></div>
+        <div class="wrap hero-content">
+          <a class="back-link" href="../menu-list/index.html">← All menus</a>
+          <p class="eyebrow" style="color: #e1c58e">
+            LOUNGE · FOOD & REFRESHMENTS
+          </p>
+          <h1>The Poise Bar<br /><em>Menu.</em></h1>
+          <p>
+            A stylish lounge menu featuring grills, platters, small bites and
+            refreshing blends.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#menu">Browse the menu ↓</a
+            ><a class="button button-outline" href="tel:+2347089140339"
+              >Call to confirm</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="menu-section" id="menu">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">MADE FOR YOUR MOMENT</p>
+              <h2>Explore the <em>menu.</em></h2>
+            </div>
+            <p>
+              Browse by category. Menu selections and prices can change, so
+              contact the team to confirm availability before visiting.
+            </p>
+          </div>
+
+          <div class="menu-search">
+            <div class="search-box">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+
+              <input
+                type="search"
+                id="menuSearch"
+                placeholder="Search dishes, drinks or ingredients..."
+                autocomplete="off"
+                aria-label="Search The Poise Bar menu"
+              />
+
+              <button type="button" id="clearSearch" hidden>Clear</button>
+            </div>
+
+            <p id="searchResults" aria-live="polite"></p>
+
+            <div id="noResults" hidden>
+              <h3>No matching dishes found</h3>
+              <p>Try another dish or search term.</p>
+            </div>
+          </div>
+
+          <div class="menu-layout">
+            <nav class="category-nav" aria-label="Menu categories">
+              <a href="#category-0">Aperitifs</a>
+              <a href="#category-1">Liquor</a>
+              <a href="#category-2">Whiskey</a>
+              <a href="#category-3">Whiskey (Single Malt)</a>
+              <a href="#category-4">Cognac</a>
+              <a href="#category-5">Gin</a>
+              <a href="#category-6">Vodka</a>
+              <a href="#category-7">Rum</a>
+              <a href="#category-8">Tequila</a>
+              <a href="#category-9">Champagne & Sparkling</a>
+              <a href="#category-10">House Wine</a>
+              <a href="#category-11">Other Wine</a>
+              <a href="#category-12">Classic Cocktails</a>
+              <a href="#category-13">Signature Cocktails</a>
+              <a href="#category-14">Virgin Cocktails</a>
+              <a href="#category-15">Classic Virgin Cocktails</a>
+              <a href="#category-16">Campari Signature</a>
+              <a href="#category-17">Smoothies</a>
+              <a href="#category-18">Milkshakes</a>
+              <a href="#category-19">Juice / Soft Drinks</a>
+              <a href="#category-20">Beer & Cider</a>
+              <a href="#category-21">Cigarette</a>
+              <a href="#category-22">Shisha</a>
+              <a href="#category-23">Appetizers & Salads</a>
+              <a href="#category-24">Home Made Pepper Soup</a>
+              <a href="#category-25">From the Grill</a>
+              <a href="#category-26">Platters</a>
+              <a href="#category-27">Wraps & Burgers</a>
+              <a href="#category-28">Pasta & Noodles</a>
+              <a href="#category-29">Spicy Bites</a>
+              <a href="#category-30">Suya</a>
+              <a href="#category-31">Soups, Litres & Bulk Stews</a>
+              <a href="#category-32">Main Lunch & Dinner Dishes</a>
+              <a href="#category-33">Breakfast & Sauces</a>
+              <a href="#category-34">Sides, Extras & Add-ons</a>
+            </nav>
+
+            <div class="menu-groups" id="menuGroups">
+              <section class="menu-group" id="category-0">
+                <h3>Aperitifs</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Campari</span><strong>₦45,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Jagermeister</span><strong>₦43,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Martini Extra Dry</span><strong>₦53,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Martini Bianco</span><strong>₦53,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Martini Rosso</span><strong>₦53,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Jagermeister Tot</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Campari Tot</span><strong>₦3,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Vodka Tot</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Rum Tot</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Campari 25cl</span><strong>₦11,300</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-1">
+                <h3>Liquor</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Baileys Irish Cream</span><strong>₦48,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Dala</span><strong>₦27,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Vintage Longrich</span><strong>₦43,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>American Honey</span><strong>₦43,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Cointreau</span><strong>₦54,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-2">
+                <h3>Whiskey</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>O Driscoll</span><strong>₦37,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Johnnie Walker Black Label</span
+                    ><strong>₦75,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Johnnie Walker Gold Label</span
+                    ><strong>₦96,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Johnnie Walker Red Label</span
+                    ><strong>₦53,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Johnnie Walker Blue Label</span
+                    ><strong>₦645,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Johnnie Walker Blonde Label</span
+                    ><strong>₦75,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Jack Daniels</span><strong>₦64,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Jameson Black Barrel</span><strong>₦70,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Jameson Original</span><strong>₦53,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>John Bannermans</span><strong>₦32,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Wild Turkey</span><strong>₦48,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Williams Lawson</span><strong>₦37,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Glenlivet 12 Years</span><strong>₦100,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Glenlivet 15 Years</span><strong>₦150,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Glenlivet 18 Years</span><strong>₦205,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chivas 15 Years</span><strong>₦96,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chivas 18 Years</span><strong>₦155,900</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grant Tw</span><strong>₦64,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Monkey Shoulder</span><strong>₦96,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grant 12 Years</span><strong>₦70,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fercullen 15 Years</span><strong>₦139,800</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-3">
+                <h3>Whiskey (Single Malt)</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Glenfiddich 12 Years</span><strong>₦118,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Glenfiddich 15 Years</span><strong>₦150,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Glenfiddich 18 Years</span><strong>₦247,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Glenfiddich 21 Years</span><strong>₦591,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Glenmorangie Original</span><strong>₦107,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Macallan 12 Years</span><strong>₦145,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Macallan 15 Years</span><strong>₦220,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>The Voitis Single Malt Whiskey</span
+                    ><strong>₦80,800</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-4">
+                <h3>Cognac</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Remy Martin VSOP</span><strong>₦161,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Remy Martin 1738</span><strong>₦183,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Remy Martin XO</span><strong>₦537,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Dusse VSOP</span><strong>₦140,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Hennessy VS</span><strong>₦130,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Hennessy VSOP</span><strong>₦183,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Hennessy XO</span><strong>₦527,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Martell Blue Swift</span><strong>₦177,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Martell VS</span><strong>₦124,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Martell XO</span><strong>₦451,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Meukow VS</span><strong>₦123,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Meukow VSOP</span><strong>₦156,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Bardar VS 3 Years</span><strong>₦32,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Bardar VSOP 5 Years</span><strong>₦48,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Bardar XO 7 Years</span><strong>₦60,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Bardar XO 10 Years</span><strong>₦107,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Drevnii Monah</span><strong>₦27,700</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-5">
+                <h3>Gin</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Hendricks</span><strong>₦48,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Gordon’s</span><strong>₦48,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Beefeater</span><strong>₦54,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Tanqueray</span><strong>₦37,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Bombay Sapphire</span><strong>₦54,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Bombay Tot</span><strong>₦3,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Gordon Tot</span><strong>₦3,800</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-6">
+                <h3>Vodka</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Ciroc</span><strong>₦107,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Ciroc Red Berry</span><strong>₦107,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Ciroc Pineapple</span><strong>₦107,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Smirnoff Red</span><strong>₦48,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Absolute Blue</span><strong>₦40,900</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Skyy Vodka</span><strong>₦50,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Belvedere</span><strong>₦52,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grey Goose</span><strong>₦70,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-7">
+                <h3>Rum</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Captain Morgan Dark</span><strong>₦37,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Captain Morgan Spiced</span><strong>₦37,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Bacardi White</span><strong>₦37,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Bacardi Spice</span><strong>₦37,700</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-8">
+                <h3>Tequila</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Sierra Silva</span><strong>₦48,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Olmeca Bianco</span><strong>₦64,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Olmeca Gold</span><strong>₦64,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Olmeca White</span><strong>₦60,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Don Julio</span><strong>₦645,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Casa Maestri TSPD</span><strong>₦268,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Casamigos</span><strong>₦268,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>AZUL</span><strong>₦700,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Tequila Tot</span><strong>₦4,300</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-9">
+                <h3>Champagne & Sparkling</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Laurent Perrier Brut</span><strong>₦150,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Laurent Perrier Rose</span><strong>₦220,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Moet & Chandon Brut Imperial</span
+                    ><strong>₦182,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Moet & Chandon Rose Imperial</span
+                    ><strong>₦220,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Moet & Chandon Nectar Rose</span
+                    ><strong>₦220,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Moet & Chandon Nectar Brut</span
+                    ><strong>₦200,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Dom Perignon Rose</span><strong>₦698,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Dom Perignon Brut</span><strong>₦645,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Veuve Clicquot Brut</span><strong>₦172,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Veuve Clicquot Rose</span><strong>₦193,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Veuve Clicquot Rich</span><strong>₦220,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Louis Roederer Cristal</span><strong>₦645,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Martini Brut</span><strong>₦37,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Martini Rose</span><strong>₦43,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Andre Brut</span><strong>₦30,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Andre Rose</span><strong>₦37,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Blue Nun 24k Gold</span><strong>₦64,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Blue Nun Pink Ice</span><strong>₦27,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Belaire Rose</span><strong>₦123,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Leon Del Sol</span><strong>₦20,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Four Cousins Sparkling Wine</span
+                    ><strong>₦30,800</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-10">
+                <h3>House Wine</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>White</span><strong>₦47,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Red</span><strong>₦16,700</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-11">
+                <h3>Other Wine</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Santa Alba Sweet Red</span><strong>₦27,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Santa Alba Sour</span><strong>₦27,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Four Cousins</span><strong>₦29,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Escudo Rojo Red</span><strong>₦43,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Vansha Blend 2017</span><strong>₦27,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Cavalo Bianco</span><strong>₦27,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Expression</span><strong>₦40,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Asconi Agor</span><strong>₦37,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Marques De Berol</span><strong>₦37,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Phillipe Daynac Chardonnay 2018</span
+                    ><strong>₦29,100</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Phillipe Daynac Merlot 2018</span
+                    ><strong>₦29,100</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Eisberg Non Alcoholic</span><strong>₦37,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Sweet Lips</span><strong>₦37,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Dacian Treasure Merlot</span><strong>₦32,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Dacian Treasure Medium Sweet</span
+                    ><strong>₦32,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chateau Vartely Sauvignon Sweet Red Wine</span
+                    ><strong>₦32,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chateau Vartely Muscat White</span
+                    ><strong>₦27,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chateau Vartely Muscat Red</span
+                    ><strong>₦27,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chateau Vartely Muscat Rose</span
+                    ><strong>₦27,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chateau Vartely Individo Saperavi</span
+                    ><strong>₦32,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span
+                      >Chateau Vartely Individo Merlot, Cabernet Sauvignon</span
+                    ><strong>₦43,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-12">
+                <h3>Classic Cocktails</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Long Island</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Mojito</span><strong>₦8,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Margarita</span><strong>₦8,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Cosmopolitan</span><strong>₦8,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Whiskey Sour</span><strong>₦8,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Old Fashioned</span><strong>₦8,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Sea Breeze</span><strong>₦8,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Mai-Tai</span><strong>₦8,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Negroni</span><strong>₦8,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Pinacolada</span><strong>₦8,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Sex on the Beach</span><strong>₦8,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Moscow Mule</span><strong>₦8,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Sling Margarita</span><strong>₦8,600</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-13">
+                <h3>Signature Cocktails</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>White Fish</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farmer’s Punch</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fish Farm House of Zombie</span
+                    ><strong>₦21,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Blueberry</span><strong>₦21,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farmer’s Vibez</span><strong>₦23,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Traffic</span><strong>₦21,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>La Santa Maria</span><strong>₦21,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Road to Fish Farm</span><strong>₦21,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Home Coming</span><strong>₦21,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>The Rising Moon</span><strong>₦8,100</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farmer’s Delight</span><strong>₦7,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Beer Punch</span><strong>₦8,100</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Cool Lava</span><strong>₦8,100</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Kiwi Kiss Love</span><strong>₦8,100</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Moon Light</span><strong>₦8,100</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-14">
+                <h3>Virgin Cocktails</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Honeymoon</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Frosty Lime</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Cool Passion</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Blackberry Cool</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Virgin Kiwi Kiss Love</span><strong>₦5,400</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-15">
+                <h3>Classic Virgin Cocktails</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Virgin Colada</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Virgin Daiquiri</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Virgin Mojito</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chapman</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fruit Punch</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Lemonade</span><strong>₦5,400</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-16">
+                <h3>Campari Signature</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Campari Negroni</span><strong>₦6,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Campari Tonic</span><strong>₦6,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Campari Beer</span><strong>₦6,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Campari Sweet</span><strong>₦6,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-17">
+                <h3>Smoothies</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Green Mojito</span><strong>₦6,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Big Banana</span><strong>₦6,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>F & F Freshers</span><strong>₦6,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>MD Smoothie</span><strong>₦6,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Banana Island</span><strong>₦6,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Strawberry Way</span><strong>₦6,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Pineapple Smoothie</span><strong>₦6,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Ginger to Ginger</span><strong>₦6,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farmer’s Smoothie</span><strong>₦6,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Make your own smoothie</span><strong>₦7,600</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-18">
+                <h3>Milkshakes</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Vanilla Milkshake</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chocolate Milkshake</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Strawberry Milkshake</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Kiwi Milkshake</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Caramel Milkshake</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Oreo Milkshake</span><strong>₦13,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farmers Milkshake</span><strong>₦13,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Barman’s Special</span><strong>₦20,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Greek Yoghurt Parfait</span><strong>₦5,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Ice Cream Parfait</span><strong>₦4,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-19">
+                <h3>Juice / Soft Drinks</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Coke</span><strong>₦1,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fanta</span><strong>₦1,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Sprite</span><strong>₦1,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Tonic</span><strong>₦1,100</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Soda Water</span><strong>₦1,100</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Bitter Lemon</span><strong>₦1,100</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Water</span><strong>₦1,100</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Malta Guinness</span><strong>₦1,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farouz</span><strong>₦1,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Red Bull</span><strong>₦3,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Pack of Juice</span><strong>₦5,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Hollandia Yogurt</span><strong>₦4,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Pack of Cranberry Juice</span><strong>₦9,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-20">
+                <h3>Beer & Cider</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Star</span><strong>₦2,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Guinness Stout (Small)</span><strong>₦2,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Tiger Beer</span><strong>₦2,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Gulder</span><strong>₦2,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Budweiser</span><strong>₦3,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Trophy</span><strong>₦2,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>33 Lager</span><strong>₦3,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Desperado</span><strong>₦2,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Flying Fish</span><strong>₦2,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Goldberg</span><strong>₦2,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Guinness Smooth</span><strong>₦3,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Legend Stout</span><strong>₦2,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Star Radler</span><strong>₦2,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Castle Lite</span><strong>₦2,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Budweiser Royale</span><strong>₦3,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Black Bullet</span><strong>₦5,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Origin Beer</span><strong>₦2,700</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Origin Bitters (Small)</span><strong>₦4,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Origin Bitters (Big)</span><strong>₦16,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Heineken Draught Beer</span><strong>₦3,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Heineken (Big)</span><strong>₦3,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Smirnoff Ice (Small)</span><strong>₦2,700</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-21">
+                <h3>Cigarette</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>1 Pack of Cigarette</span><strong>₦3,300</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-22">
+                <h3>Shisha</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>All Flavours</span><strong>₦14,500</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-23">
+                <h3>Appetizers & Salads</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Catfish balls in sauce</span><strong>₦23,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chili prawns</span><strong>₦28,900</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fish farmer’s mix</span><strong>₦12,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fish signature</span><strong>₦6,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farmer’s Chef Salad</span><strong>₦15,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Prawns Caesar Salad</span><strong>₦18,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Shrimps tempura</span><strong>₦15,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Shrimps Cocktail</span><strong>₦12,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Shrimps rolls</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Asian Snacks</span><strong>₦18,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Beef kebab</span><strong>₦17,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chicken teriyaki</span><strong>₦18,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Small Chops</span><strong>₦5,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fruit Salad</span><strong>₦6,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>King prawns</span><strong>₦8,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fish fong</span><strong>₦7,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chicken ginger</span><strong>₦5,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chicken nugget</span><strong>₦6,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-24">
+                <h3>Home Made Pepper Soup</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Fisherman’s Signature</span><strong>₦30,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Catfish Large Peppersoup</span
+                    ><strong>₦23,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Catfish Peppersoup</span><strong>₦23,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Croaker Large Peppersoup</span
+                    ><strong>₦21,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Croaker Peppersoup</span><strong>₦21,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chicken Peppersoup</span><strong>₦12,900</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Full Chicken Pepper Soup</span
+                    ><strong>₦27,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Goatmeat Peppersoup</span><strong>₦12,900</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Turkey Peppersoup</span><strong>₦12,900</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Extra Large Croaker</span><strong>₦30,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>XXL Croaker</span><strong>₦30,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-25">
+                <h3>From the Grill</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Grilled Catfish Large</span><strong>₦23,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grilled Croaker Large</span><strong>₦23,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grilled Croaker Medium</span><strong>₦21,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grilled half Chicken</span><strong>₦18,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grilled whole Chicken</span><strong>₦35,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grilled Jumbo Prawns</span><strong>₦36,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Jumbo prawns</span><strong>₦36,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grilled Fish Fillet</span><strong>₦20,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Grilled Salmon</span><strong>₦32,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Extra Large Croaker</span><strong>₦30,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>XXL Croaker (Grill)</span><strong>₦30,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-26">
+                <h3>Platters</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Poise Deluxe Platter / Poise Jewel</span
+                    ><strong>₦70,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Poise Gold Platter / Poise Gold</span
+                    ><strong>₦91,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Azul Platter</span><strong>₦161,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farmer’s mini</span><strong>₦25,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farmer’s Seafood Platter</span
+                    ><strong>₦86,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Surf & Turf platter</span><strong>₦193,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Kartel Platter</span><strong>₦98,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Odogwu platter</span><strong>₦268,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-27">
+                <h3>Wraps & Burgers</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Chicken Shawarma</span><strong>₦6,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Beef Shawarma</span><strong>₦6,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Mix Shawarma</span><strong>₦12,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Kartel Shawarma</span><strong>₦6,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Kartel mixed Shawarma</span><strong>₦12,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Beef/Chicken Burger</span><strong>₦14,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Double decker (Chicken & beef burger)</span
+                    ><strong>₦22,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Double decker Chicken Burger</span
+                    ><strong>₦22,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Kartel burger</span><strong>₦18,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farmer’s Club Sandwich</span><strong>₦12,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Steak Sandwich</span><strong>₦16,200</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-28">
+                <h3>Pasta & Noodles</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Chicken Sausage noodle</span><strong>₦10,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chinese Stir fry noodles</span
+                    ><strong>₦14,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farmer’s Special Spaghetti</span
+                    ><strong>₦13,900</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Pasta Alfredo</span><strong>₦17,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Seafood Pasta</span><strong>₦19,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Singapore noodles</span><strong>₦12,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Spaghetti Bolognese</span><strong>₦15,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Kartel Pasta</span><strong>₦18,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-29">
+                <h3>Spicy Bites</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Fikwobi</span><strong>₦23,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Isi Ewu (goat head)</span><strong>₦18,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Nkwobi (cow leg)</span><strong>₦12,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chikwobi</span><strong>₦10,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Peppered Snail</span><strong>₦18,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Spicy Chicken Wings</span><strong>₦12,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Peppered Chicken</span><strong>₦12,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Peppered Turkey</span><strong>₦12,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Peppered Goat Meat</span><strong>₦12,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Spicy Chicken wings Kartel</span
+                    ><strong>₦12,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Peppered Beef</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Peppered Gizzard</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Asun</span><strong>₦8,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Kartel Asun</span><strong>₦10,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-30">
+                <h3>Suya</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Ram</span><strong>₦15,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Guinea Fowl</span><strong>₦21,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chicken Suya</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Beef Suya</span><strong>₦10,800</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-31">
+                <h3>Soups, Litres & Bulk Stews</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Seafood Okro 1 liter</span><strong>₦43,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fisherman’s Soup 1 liter</span
+                    ><strong>₦43,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Seafood Okro 2 liter</span><strong>₦87,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fisherman’s Soup 2 liter</span
+                    ><strong>₦87,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span
+                      >Eforio Vegetable / Ogbono / Okro / Egusi Soup 1 ltr</span
+                    ><strong>₦28,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span
+                      >Eforio Vegetable / Ogbono / Okro / Egusi Soup 2 ltr</span
+                    ><strong>₦60,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Turkey Stew (Bulk)</span><strong>₦51,600</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>1 Litre of stew</span><strong>₦25,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Catfish Stew</span><strong>₦26,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Croaker Stew</span><strong>₦24,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Beef Stew</span><strong>₦12,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Eforio / Egusi / Ogbono / Okro / Vegetable</span
+                    ><strong>₦17,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Seafood Okro</span><strong>₦25,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fisherman soup</span><strong>₦25,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Tilapia Stew</span><strong>₦17,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Afang Soup</span><strong>₦17,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Turkey / Goatmeat Stew</span><strong>₦12,900</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-32">
+                <h3>Main Lunch & Dinner Dishes</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Jollof fried rice + Proteins</span
+                    ><strong>₦17,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Jollof / fried rice fiesta</span
+                    ><strong>₦18,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Seafood Vegetable</span><strong>₦25,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Buffet</span><strong>₦30,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chinese rice</span><strong>₦18,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Shrimps Chinese rice</span><strong>₦10,200</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farmers crunchy fried fish</span
+                    ><strong>₦7,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Coconut rice</span><strong>₦17,300</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Seafood Coconut rice</span><strong>₦22,400</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Jambalaya rice</span><strong>₦19,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Oriental rice</span><strong>₦15,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Asun rice</span><strong>₦16,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Farmer’s traditional rice</span
+                    ><strong>₦15,000</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-33">
+                <h3>Breakfast & Sauces</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Fully Loaded English breakfast</span
+                    ><strong>₦20,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Corned beef Sauce</span><strong>₦12,900</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Egg Sauce / Fish Sauce</span><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Chicken / Sweet Corn Soup</span
+                    ><strong>₦10,800</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Seafood Chowder / Chicken nugget</span
+                    ><strong>₦16,200</strong>
+                  </div>
+                </div>
+              </section>
+
+              <section class="menu-group" id="category-34">
+                <h3>Sides, Extras & Add-ons</h3>
+                <div class="menu-items">
+                  <div class="menu-item">
+                    <span>Coleslaw</span><strong>₦2,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Eba / Poundo / Semo / Amala</span
+                    ><strong>₦3,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>French fries / Plantain / Potato / Yam</span
+                    ><strong>₦3,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Fried rice / Jollof rice</span><strong>₦4,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>White rice</span><strong>₦3,500</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Mashed potato</span><strong>₦4,000</strong>
+                  </div>
+                  <div class="menu-item">
+                    <span>Sausage</span><strong>₦1,500</strong>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="menu-cta">
+        <div class="wrap menu-cta-inner">
+          <div>
+            <p class="eyebrow" style="color: #e1c58e">YOUR NEXT VISIT</p>
+            <h2>Make it a <em>moment.</em></h2>
+            <p>
+              Questions about an item or its current price? Contact the Fish
+              Farm Lagos team to confirm the latest menu.
+            </p>
+          </div>
+          <a class="button button-gold" href="tel:+2347089140339"
+            >Call +234 708 914 0339 ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <span
+          >© <span data-year></span> Fish Farm Lagos · Concept recreation for
+          learning</span
+        ><span>1–3 Ogudu Road, Ogudu, Lagos</span
+        ><a href="../menu-list/index.html">Back to all menus ↑</a>
+      </div>
+    </footer>
+
+    <script src="js/menu.js"></script>
+  </body>
+</html>

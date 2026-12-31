@@ -1,0 +1,1191 @@
+/* =========================================================
+   FISH FARM LAGOS — INDIVIDUAL MENU STYLESHEET
+   Page: The Poise Bar
+   Theme: Navy Blue / Ocean Blue / Sky Blue / White
+========================================================= */
+
+/* =======================
+   1. ROOT VARIABLES
+======================= */
+
+:root {
+  --ink: #082f5f;
+  --ink-soft: #0b3d73;
+  --navy-dark: #05264d;
+
+  --cream: #f7fafd;
+  --paper: #ffffff;
+
+  --blue: #0878d1;
+  --blue-light: #65bfff;
+  --blue-pale: #eaf5ff;
+
+  --muted: #647b96;
+  --line: rgba(8, 47, 95, 0.14);
+
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
+
+  --shadow: 0 15px 40px rgba(8, 47, 95, 0.08);
+}
+
+/* =======================
+   2. RESET & FOUNDATION
+======================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.wrap {
+  width: min(1160px, 90%);
+  margin-inline: auto;
+}
+
+::selection {
+  background: var(--blue);
+  color: white;
+}
+
+/* =======================
+   3. ANNOUNCEMENT BAR
+======================= */
+
+.announcement {
+  min-height: 36px;
+  padding: 8px 5%;
+  background: #0879d4;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+
+  font-size: 11px;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 10px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.announcement a {
+  color: whitesmoke;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.announcement a:hover {
+  color: white;
+}
+
+/* =======================
+   4. SITE HEADER
+======================= */
+
+.site-header {
+  position: relative;
+  z-index: 20;
+
+  min-height: 88px;
+  padding: 15px 5%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  background: rgba(5, 43, 84, 0.98);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.brand-copy strong {
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.brand-copy small {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 8px;
+  letter-spacing: 1.4px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav > a {
+  position: relative;
+  color: #abb4c0;
+  font-size: 12px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav > a:not(.nav-cta)::after {
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -7px;
+  background: var(--blue);
+  transition: width 0.3s ease;
+}
+
+.nav > a:not(.nav-cta):hover {
+  color: var(--blue);
+}
+
+.nav > a:not(.nav-cta):hover::after {
+  width: 100%;
+}
+
+.nav .nav-cta {
+  padding: 13px 19px;
+  background: var(--ink);
+  color: white;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+  border: 1px solid rgba(101, 191, 255, 0.75);
+}
+
+.nav .nav-cta:hover {
+  background: var(--blue);
+  transform: translateY(-2px);
+}
+
+/* =======================
+   5. BUTTONS
+======================= */
+
+.button {
+  min-height: 48px;
+  padding: 13px 22px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  border: 1px solid transparent;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+.button-gold {
+  background: var(--blue);
+  color: white;
+}
+
+.button-gold:hover {
+  background: var(--blue-light);
+  color: var(--navy-dark);
+}
+
+.button-outline {
+  border-color: rgba(255, 255, 255, 0.7);
+  background: transparent;
+  color: white;
+}
+
+.button-outline:hover {
+  background: white;
+  color: var(--ink);
+  border-color: white;
+}
+
+/* =======================
+   6. MENU HERO
+======================= */
+
+.menu-hero {
+  position: relative;
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--navy-dark);
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  transform: scale(1.02);
+  animation: heroZoom 15s ease-in-out infinite alternate;
+}
+
+@keyframes heroZoom {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.08);
+  }
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3, 28, 58, 0.91) 0%,
+      rgba(3, 28, 58, 0.67) 48%,
+      rgba(3, 28, 58, 0.18) 100%
+    ),
+    linear-gradient(0deg, rgba(3, 28, 58, 0.35), transparent 55%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding-top: 90px;
+  padding-bottom: 90px;
+  color: white;
+  animation: heroReveal 1s ease both;
+}
+
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 38px;
+
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 11px;
+  font-weight: 600;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.back-link:hover {
+  color: var(--blue-light);
+  transform: translateX(-5px);
+}
+
+.eyebrow {
+  margin-bottom: 15px;
+
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.eyebrow[style] {
+  color: var(--blue-light) !important;
+}
+
+.hero-content h1 {
+  max-width: 750px;
+  margin-bottom: 20px;
+
+  font-family: var(--serif);
+  font-size: clamp(42px, 6.5vw, 76px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+}
+
+.hero-content h1 em,
+.section-head h2 em,
+.menu-cta h2 em {
+  color: var(--blue-light);
+  font-weight: 400;
+}
+
+.hero-content > p:not(.eyebrow) {
+  max-width: 520px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 32px;
+}
+
+/* =======================
+   7. MENU SECTION
+======================= */
+
+.menu-section {
+  padding: 105px 0 110px;
+  background: var(--cream);
+}
+
+.section-head {
+  margin-bottom: 55px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.section-head .eyebrow {
+  margin-bottom: 12px;
+}
+
+.section-head h2 {
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.section-head h2 em {
+  color: var(--blue);
+}
+
+.section-head > p {
+  max-width: 390px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* =======================
+   8. MENU LAYOUT
+======================= */
+
+.menu-layout {
+  display: grid;
+
+  /* Left category panel + flexible menu content */
+  grid-template-columns: 245px minmax(0, 1fr);
+
+  align-items: start;
+  gap: 45px;
+  width: 100%;
+}
+
+.category-nav {
+  position: sticky;
+  top: 25px;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: 15px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.menu-groups {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+/* =======================
+   9. CATEGORY NAVIGATION
+======================= */
+
+.category-nav a {
+  display: block;
+  width: 100%;
+  padding: 13px 14px;
+
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    padding 0.3s ease;
+}
+
+.category-nav a.active {
+  background: var(--blue);
+  color: white;
+  border-color: var(--blue);
+}
+
+.category-nav a.active:hover {
+  background: var(--ink);
+  color: white;
+}
+
+.category-nav a:last-child {
+  border-bottom: none;
+}
+
+.category-nav a:hover,
+.category-nav a:focus-visible {
+  padding-left: 20px;
+  background: var(--blue-pale);
+  color: var(--blue);
+  outline: none;
+}
+
+/* =======================
+   10. MENU GROUPS
+======================= */
+
+.menu-group {
+  display: block;
+  width: 100%;
+  min-width: 0;
+
+  margin-bottom: 35px;
+  padding: 32px;
+
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 28px rgba(8, 47, 95, 0.035);
+
+  scroll-margin-top: 25px;
+
+  transition:
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.menu-group:hover {
+  border-color: rgba(8, 120, 209, 0.3);
+  box-shadow: var(--shadow);
+}
+
+.menu-group h3 {
+  position: relative;
+  display: block;
+  width: 100%;
+
+  margin-bottom: 23px;
+  padding-bottom: 17px;
+
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.4;
+
+  overflow-wrap: break-word;
+}
+
+.menu-group h3::after {
+  position: absolute;
+  content: "";
+
+  width: 48px;
+  height: 3px;
+
+  left: 0;
+  bottom: 0;
+
+  background: var(--blue);
+}
+
+/* =======================
+   11. MENU ITEMS
+======================= */
+
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  column-gap: 30px;
+  row-gap: 0;
+
+  width: 100%;
+  min-width: 0;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 57px;
+
+  padding: 14px 0;
+  gap: 15px;
+
+  border-bottom: 1px solid var(--line);
+}
+
+.menu-item span {
+  flex: 1;
+  min-width: 0;
+
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.6;
+
+  overflow-wrap: break-word;
+}
+
+.menu-item strong {
+  flex-shrink: 0;
+
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.menu-item:hover span {
+  color: var(--blue);
+}
+
+/* =======================
+   12. MENU FOOTNOTE
+======================= */
+
+.menu-footnote {
+  margin-top: 25px;
+  padding: 20px;
+
+  background: var(--blue-pale);
+  border-left: 3px solid var(--blue);
+
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* =======================
+   13. MENU CTA
+======================= */
+
+.menu-cta {
+  position: relative;
+  padding: 85px 0;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(101, 191, 255, 0.2),
+      transparent 35%
+    ),
+    var(--navy-dark);
+
+  color: white;
+}
+
+.menu-cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.menu-cta-inner > div {
+  max-width: 600px;
+}
+
+.menu-cta h2 {
+  margin-bottom: 15px;
+
+  font-family: var(--serif);
+  font-size: clamp(38px, 5vw, 55px);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.menu-cta h2 em {
+  color: var(--blue-light);
+}
+
+.menu-cta-inner > div > p:last-child {
+  max-width: 480px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* =======================
+   14. FOOTER
+======================= */
+
+.footer {
+  padding: 25px 0;
+  background: #031d3b;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-inner span,
+.footer-inner a {
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.footer-inner a {
+  color: var(--blue-light);
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.footer-inner a:hover {
+  color: white;
+}
+
+/* =======================
+   15. RESPONSIVE DESIGN
+======================= */
+
+/* Tablets */
+
+@media (max-width: 900px) {
+  .site-header {
+    padding-inline: 4%;
+  }
+
+  .nav {
+    gap: 18px;
+  }
+
+  .menu-layout {
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .category-nav {
+    padding: 10px;
+  }
+
+  .menu-group {
+    padding: 25px;
+  }
+
+  .menu-items {
+    grid-template-columns: 1fr;
+  }
+
+  .section-head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .announcement {
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 9px;
+  }
+
+  .site-header {
+    min-height: 75px;
+    padding: 12px 5%;
+  }
+
+  .brand-mark {
+    width: 45px;
+    height: 45px;
+  }
+
+  .brand-copy strong {
+    font-size: 16px;
+  }
+
+  .brand-copy small {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+
+    padding: 20px 5%;
+
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+
+    background: var(--navy-dark);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .nav > a {
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    color: white;
+  }
+
+  .nav .nav-cta {
+    margin-top: 12px;
+    padding: 14px;
+    text-align: center;
+    background: var(--blue);
+  }
+
+  .menu-hero {
+    min-height: 570px;
+  }
+
+  .hero-shade {
+    background: rgba(3, 28, 58, 0.72);
+  }
+
+  .hero-content {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(40px, 11vw, 57px);
+  }
+
+  .hero-content > p:not(.eyebrow) {
+    font-size: 12px;
+  }
+
+  .hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+    max-width: 260px;
+  }
+
+  .menu-section {
+    padding: 70px 0;
+  }
+
+  .section-head {
+    margin-bottom: 35px;
+  }
+
+  .section-head h2 {
+    font-size: 39px;
+  }
+
+  .menu-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .category-nav {
+    position: static;
+
+    display: flex;
+    gap: 8px;
+
+    width: 100%;
+    overflow-x: auto;
+
+    padding: 10px;
+    white-space: nowrap;
+
+    scrollbar-width: thin;
+    scrollbar-color: var(--blue) var(--blue-pale);
+  }
+
+  .category-nav a {
+    flex-shrink: 0;
+    width: auto;
+
+    padding: 11px 14px;
+
+    background: var(--blue-pale);
+    border: 1px solid var(--line);
+
+    font-size: 10px;
+  }
+
+  .category-nav a:hover {
+    padding-left: 14px;
+    background: var(--blue);
+    color: white;
+  }
+
+  .menu-group {
+    margin-bottom: 22px;
+    padding: 22px 18px;
+  }
+
+  .menu-group h3 {
+    font-size: 23px;
+  }
+
+  .menu-items {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-item {
+    gap: 10px;
+  }
+
+  .menu-item span {
+    font-size: 11px;
+  }
+
+  .menu-item strong {
+    font-size: 11px;
+  }
+
+  .menu-cta {
+    padding: 65px 0;
+  }
+
+  .menu-cta-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .menu-cta h2 {
+    font-size: 42px;
+  }
+
+  .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* Small phones */
+
+@media (max-width: 380px) {
+  .brand-copy strong {
+    font-size: 14px;
+  }
+
+  .brand-copy small {
+    font-size: 6px;
+  }
+
+  .hero-content h1 {
+    font-size: 37px;
+  }
+
+  .menu-group {
+    padding: 19px 14px;
+  }
+
+  .menu-item {
+    align-items: flex-start;
+  }
+}
+
+/* =======================
+   16. ACCESSIBILITY
+======================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =======================
+   17. MOBILE NAVIGATION
+======================= */
+
+.menu-toggle {
+  display: none;
+
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+
+  border: 1px solid var(--line);
+  background: white;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 100%;
+  height: 2px;
+
+  background: var(--ink);
+  transition: 0.3s ease;
+}
+
+.menu-toggle.active span:first-child {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.active span:last-child {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+@media (max-width: 650px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+}
+
+/* =========================================
+   18. POISE MENU SEARCH
+========================================= */
+
+.menu-search {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 35px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: 10px 20px;
+
+  border: 1px solid rgba(197, 165, 107, 0.45);
+  border-radius: 50px;
+
+  background: #fff;
+
+  transition:
+    border-color 0.3s,
+    box-shadow 0.3s;
+}
+
+.search-box:focus-within {
+  border-color: var(--blue);
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.search-icon {
+  flex-shrink: 0;
+  color: var(--blue);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.search-box input {
+  flex: 1;
+
+  width: 100%;
+  min-width: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+  color: var(--ink);
+
+  font-family: var(--sans);
+  font-size: 14px;
+}
+
+.search-box input::placeholder {
+  color: #999;
+}
+
+#clearSearch {
+  flex-shrink: 0;
+
+  border: none;
+  background: transparent;
+
+  color: var(--blue);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+#clearSearch:hover {
+  color: var(--ink);
+}
+
+#searchResults {
+  min-height: 20px;
+  margin: 10px 15px;
+
+  color: var(--muted);
+  font-size: 13px;
+}
+
+#noResults {
+  padding: 35px 15px;
+  text-align: center;
+  color: var(--muted);
+}
+
+#noResults h3 {
+  margin-bottom: 8px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 23px;
+}
+
+#noResults p {
+  font-size: 13px;
+}
+
+/* Search visibility controls */
+
+.menu-item[hidden],
+.menu-group[hidden],
+.category-nav a[hidden],
+#noResults[hidden],
+#clearSearch[hidden] {
+  display: none !important;
+}
+
+/* Search responsive styling */
+
+@media (max-width: 600px) {
+  .menu-search {
+    margin: 0 auto 25px;
+  }
+
+  .search-box {
+    padding: 12px 15px;
+  }
+
+  .search-box input {
+    font-size: 13px;
+  }
+}
